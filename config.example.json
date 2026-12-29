@@ -19,6 +19,9 @@
     "triviaHelp": {
       "enabled": true
     },
+    "triviaInvite": {
+      "enabled": true
+    },
     "triviaPing": {
       "enabled": true
     },
