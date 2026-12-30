@@ -12,7 +12,7 @@
             "cwd": "${workspaceFolder}",
             "runtimeExecutable": "node",
             "args": ["${workspaceFolder}/index.js", "--configfile=${workspaceFolder}/config_dev.json"],
-            "outputCapture": "console",
+            "outputCapture": "std",
             "skipFiles": ["<node_internals>/**"],
             "restart": false
         }

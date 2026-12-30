@@ -19,6 +19,9 @@
     "triviaHelp": {
       "enabled": true
     },
+    "triviaInvite": {
+      "enabled": true
+    },
     "triviaPing": {
       "enabled": true
     },
@@ -64,7 +67,10 @@
   "login-timeout": 30000,
   "shard-count": "auto",
   "stat-file": "./stats.json",
+
   "use-slash-commands": true,
+  "prefix": "trivia ",
+  "categories-in-channel": false,
 
   "debug-mode": false,
   "debug-log": false,
