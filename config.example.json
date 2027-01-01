@@ -51,6 +51,7 @@
   "rounds-fixed-number": 15,
   "score-multiplier-max": 0,
   "score-value": { "easy": 100, "medium": 200, "hard": 300 },
+  "use-experimental-cache": false,
   "use-fixed-rounds": false,
 
   "allow-bots": false,
